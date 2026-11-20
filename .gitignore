@@ -1,0 +1,23 @@
+# Dependencies
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Local config and secrets
+.env
+
+# Generated indexes and caches
+dino_index.npz
+dino_index_meta.json
+chroma_db/
+.pytest_cache/
+.ruff_cache/
+.streamlit/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

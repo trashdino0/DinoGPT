@@ -1,0 +1,8 @@
+# DinoGPT dependencies — all free tiers, Windows + Python 3.13 tested
+streamlit>=1.36
+google-genai>=1.0.0
+groq>=0.11.0
+sentence-transformers>=3.0.0
+scikit-learn>=1.5.0
+numpy>=1.26.0
+python-dotenv>=1.0.0
