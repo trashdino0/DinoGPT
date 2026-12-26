@@ -55,7 +55,6 @@ def _strip_noise(text: str) -> str:
         if m and m.group(1).strip().lower() in _NOISE_HEADERS:
             break
         kept.append(line)
-    # Collapse 3+ blank lines, strip wiki-ish leftover markers.
     cleaned = "\n".join(kept)
     cleaned = re.sub(r"\n{3,}", "\n\n", cleaned).strip()
     return cleaned
@@ -85,8 +84,6 @@ def chunk_text(
         start = max(end, start + 1)
         if start < len(text):
             start = max(0, start - overlap)
-            if chunks and start >= len(text):
-                break
     return chunks
 
 

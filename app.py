@@ -13,7 +13,6 @@ st.caption(
     "299 Wikipedia topics (dinosaurs + marine reptiles, pterosaurs, mammals, formations). Free Gemini/Groq APIs + local RAG."
 )
 
-# Sidebar
 with st.sidebar:
     st.header("⚙️ Settings")
     status = api_status()
